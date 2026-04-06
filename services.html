@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Services - MORNING AFTER SIX</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <img src="photos/REFINED.png" alt="Morning After Six logo">
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html" class="active">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+       <section class="hero">
+    <div class="hero-overlay">
+        <div class="hero-content">
+
+            <!-- LEFT TEXT CONTENT -->
+            <div class="hero-text">
+                
+                <h1>OUR<br> CREATIVES</h1>
+                <p class="description">
+                   A look at some of our most memorable projects.
+                </p>
+                <button class="btn-primary"><a href="contact.html">CONTACT US</a></button>
+            </div>
+
+            <!-- RIGHT CARD SLIDER -->
+            <div class="hero-cards">
+                <div class="card active">
+                    <img src="photos/finca.jfif" alt="">
+                    <div class="card-info">
+                        <h4>SIGNPOSTS</h4>
+                        <p>we make quality signposts and francser signs</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="photos/baileys.jpg" alt="baileys photo">
+                    <div class="card-info">
+                        <h4>BRANDING</h4>
+                        <p>Baileys trolley branding one of our most memorable projects.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="photos/airtel.jfif" alt="Airtel kiosk branding">
+                    <div class="card-info">
+                        <h4>KIOSK BRANDING</h4>
+                        <p>Airtel kiosk branding project.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="photos/tanquery.jfif" alt="Tanquery branding">
+                    <div class="card-info">
+                        <h4>TANQUERY</h4>
+                        <p>Tanquery branding and event project.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        
+        
+    </div>
+</section>
+
+        <!-- WhatsApp Floating Button -->
+        <a href="https://wa.me/256790846321" class="whatsapp-btn" target="_blank" aria-label="Chat with us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <a href="#" class="back-to-top" title="Back to top">
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+                <div class="social-links" aria-label="Social links">
+                    <a href="mailto:morningafter6@gmail.com" aria-label="Email us">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@morningafter65" target="_blank" aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="#" aria-label="X">
+                        <i class="fab fa-x"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+                <div class="footer-meta">
+                    <p>© mas@2026</p>
+                </div>
+            </div>
+        </footer>
+        <div id="modal" onclick="this.style.display='none'" 
+     style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.9); justify-content:center; align-items:center;">
+  <img id="modalImg" style="max-width:90%; max-height:90%; border-radius:12px;">
+</div>
+
+        <script>
+            document.querySelector('.back-to-top').addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        </script>
+
+    </body>
+</html>
